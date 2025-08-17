@@ -1,0 +1,3 @@
+GET  http://localhost:3001/api/persons 
+# GET  http://localhost:3001/api/persons/68a1f508226db58fe7ea1eeb
+# GET https://full-stack-open-part3-autumn-river-52.fly.dev/api/persons

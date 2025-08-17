@@ -1,0 +1,6 @@
+POST http://localhost:3001/api/persons 
+# POST https://full-stack-open-part3-autumn-river-52.fly.dev/api/persons 
+
+Content-Type: application/json
+
+{"name":"Peter Griffin", "number":"12-34-5678"}
